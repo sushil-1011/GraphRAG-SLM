@@ -1,0 +1,91 @@
+.stApp :is(button, input, textarea, select, fieldset, [data-baseweb], [data-baseweb] > div,
+  [data-testid="stForm"], [data-testid="stExpander"], details, summary, [data-testid="stAlertContainer"],
+  [data-testid="stFileUploaderDropzone"], [data-testid="stVerticalBlockBorderWrapper"], [data-testid="stVerticalBlock"],
+  [data-testid="stProgress"] div, [data-testid="stNumberInputContainer"], [data-testid="stNumberInputContainer"] > div,
+  [data-testid="stCode"], [data-testid="stCodeBlock"], [data-testid="stImage"] img),
+[data-baseweb="popover"] *,[role="listbox"] {border-radius:0!important;box-shadow:none!important}
+.stApp :is(button,input,textarea,summary,a,[tabindex]):focus-visible,
+.stApp [data-baseweb="select"]:focus-within {outline:2px solid var(--yellow)!important;outline-offset:2px}
+.stApp :is(input,textarea) {color:var(--text);caret-color:var(--yellow)}
+.stApp [data-baseweb="input"],.stApp [data-baseweb="textarea"],.stApp [data-baseweb="select"]>div,
+.stApp [data-testid="stNumberInputContainer"],.stApp [data-testid="stFileUploaderDropzone"] {
+  background:var(--secondary);border:1px solid var(--border)
+}
+.stApp [data-testid="stNumberInputContainer"] [data-baseweb="input"] {border:0}
+.stApp [data-testid="stNumberInputContainer"] button {color:var(--blue)}
+.stApp [data-baseweb="tag"] {background:var(--button);color:var(--text)}
+.stApp button[kind], .stApp [data-testid="stDownloadButton"] button {
+  color:var(--blue);background:var(--secondary);border:1px solid var(--border);
+  min-height:38px;padding:5px 16px;transition:none
+}
+.stApp button[kind*="primary" i],.stApp button[aria-pressed="true"] {
+  background:var(--button);color:var(--text);border-color:var(--blue);font-weight:700
+}
+.stApp button[kind]:hover,.stApp [data-testid="stDownloadButton"] button:hover {
+  background:var(--button);border-color:var(--blue);color:var(--text)
+}
+.stApp button[kind]:disabled {color:var(--muted);background:var(--track);opacity:1}
+.stApp [data-testid="stButtonGroup"] button {padding:6px 14px}
+.stApp [data-testid="stForm"],.stApp details {background:var(--panel);border:1px solid var(--border)}
+.stApp details summary {color:var(--text);background:var(--secondary)}
+.stApp summary:hover {color:var(--blue)}
+.stApp hr {border-color:var(--border);margin:4px 0}
+.stApp [data-testid="stAlertContainer"] {background:var(--secondary);border:1px solid currentColor}
+.stApp :is([data-testid="stAlertContainer"]):has([data-testid*="Error"],[data-testid*="Warning"]) {color:var(--red)}
+.stApp [data-testid="stProgress"] [role="progressbar"]>div {background:var(--track)}
+.stats-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat {background:var(--panel);border:1px solid var(--border);border-top:3px solid currentColor;padding:14px 19px 13px}
+.stat span {color:var(--text);font-size:16px}
+.stat strong {display:block;font-size:35px;color:inherit;line-height:1.1;margin-top:5px}
+.stApp :is(.st-key-graphPanel,.st-key-systemPanel,.st-key-evaluationPanel,[class*="st-key-result_"],[class*="st-key-options_"]) {
+  background:var(--panel);border:1px solid var(--border);padding:18px 21px
+}
+.stApp :is(.st-key-graphPanel,.st-key-systemPanel) {height:100%;min-height:382px}
+.stApp .st-key-graphPanel [data-testid="stHorizontalBlock"] {align-items:center}
+.stApp .st-key-explore button[kind],.stApp .st-key-refresh button[kind] {
+  background:transparent;border:0;padding:0;min-height:26px;display:flex;margin-left:auto;color:var(--blue)
+}
+.stApp .st-key-explore button:hover,.stApp .st-key-refresh button:hover {text-decoration:underline}
+.st-key-explore button:after {content:"→";margin-left:6px;font-size:19px}
+.reading,.health-line {justify-content:space-between;gap:8px;line-height:1.4}
+.reading strong {font-weight:normal;font-variant-numeric:tabular-nums}
+.reading span,.health-line span:first-child {color:var(--text)}
+.track {height:8px;margin:7px 0 18px;background:var(--track)}
+.track div {height:100%;background:currentColor}
+.health-line {margin-top:10px}
+.status-footer {border-top:1px solid var(--border);padding-top:5px;margin-top:20px}
+.legend {gap:8px 20px;justify-content:center;flex-wrap:wrap;font-size:14px;line-height:1.5}
+.legend .dot {margin-right:6px;width:10px;height:10px;vertical-align:0}
+.legend span {white-space:nowrap}
+.section-label {justify-content:space-between;gap:12px}
+.section-label p,.panel-copy {color:var(--muted);margin:5px 0 0}
+.stApp .st-key-runEvaluation {text-align:right}
+.stApp .st-key-runEvaluation button {min-height:42px;padding:6px 22px}
+.summary-line {padding-top:12px;border-top:1px solid var(--border);color:var(--muted);font-size:14px;display:flex;gap:7px 20px;flex-wrap:wrap}
+.summary-line strong {font-weight:normal}
+.table-scroll {overflow:auto;max-width:100%;max-height:380px;border:1px solid var(--border)}
+.table-scroll table {border-collapse:collapse;width:100%;font-size:15px;text-align:left}
+.table-scroll :is(th,td) {padding:8px 12px;vertical-align:top;border:1px solid var(--border);line-height:1.4;min-width:70px;max-width:520px;overflow-wrap:anywhere}
+.table-scroll th {position:sticky;top:0;background:var(--secondary);color:var(--yellow);white-space:nowrap}
+.table-scroll tbody tr:nth-child(even) {background:var(--panel)}
+.table-scroll tbody tr:hover {background:var(--secondary)}
+.stApp .st-key-result_0 {border-top:3px solid var(--red)}
+.stApp .st-key-result_1 {border-top:3px solid var(--blue)}
+.stApp .st-key-result_2 {border-top:3px solid var(--green)}
+.stApp h2.red {color:var(--red)}.stApp h2.blue {color:var(--blue)}.stApp h2.green {color:var(--green)}
+.flag {padding:10px 12px;border-left:3px solid currentColor;background:var(--secondary);overflow-wrap:anywhere}
+.stApp .st-key-graphPanel iframe,.stApp .st-key-explorer iframe {display:block;border:none}
+
+.stApp [data-testid="stLayoutWrapper"]:has(> :is(.st-key-systemPanel,.st-key-graphPanel,[class*="st-key-result_"])) {flex:1}
+.stApp :is(.st-key-explore,.st-key-refresh,.st-key-runEvaluation) {align-self:flex-end}
+.stApp .st-key-systemPanel .track:last-of-type {margin-bottom:0}
+.stApp [data-testid="stButtonGroup"] button {min-width:0}
+.stApp button[kind="segmented_controlActive"] {
+  background:var(--button);border-color:var(--blue);color:var(--text);font-weight:bold
+}
+.table-scroll th {text-align:left}
+.table-scroll {scrollbar-color:var(--muted) var(--track)}
+.table-scroll table {min-width:min(620px, max(100%, 520px))}
+.stApp [data-testid="stMain"] {scroll-padding-top:calc(var(--bar) + 10px)}
+.stApp [data-testid="stSidebarContent"] {scroll-padding-top:var(--bar)}
+.stApp .st-key-explore button:after {content:"→" / ""}

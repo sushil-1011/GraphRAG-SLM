@@ -1,0 +1,63 @@
+:root {
+  --bg:#101010; --header:#080808; --sidebar:#0B0B0B; --panel:#171717;
+  --secondary:#1B1B1B; --border:#414141; --track:#333333;
+  --yellow:#F2CC50; --red:#E76B64; --green:#65C779; --blue:#619EE9;
+  --text:#E2D6BA; --muted:#BDB39E; --edge:#AAA9A3;
+  --active:#29251A; --button:#244E80;
+  --font-heading:"Times New Roman", Times, "Liberation Serif", serif;
+  --font-body:"Book Antiqua", "Palatino Linotype", Palatino, "P052", "Liberation Serif", serif;
+  --bar:76px;
+  --gutter:clamp(22px, 2.3vw, 42px);
+  color-scheme:dark;
+}
+.stApp, [data-testid="stMain"] {background:var(--bg);color:var(--text)}
+[data-testid="stHeader"] {background:transparent;height:0;pointer-events:none}
+[data-testid="stToolbar"],[data-testid="stDecoration"],[data-testid="stStatusWidget"],
+[data-testid="stSidebarHeader"] {display:none}
+[data-testid="stMainBlockContainer"] {max-width:1620px;padding:calc(var(--bar) + 10px) var(--gutter) 38px}
+[data-testid="stMain"] [data-testid="stVerticalBlock"] {gap:16px}
+[data-testid="stSidebar"] {background:var(--sidebar);border-right:1px solid var(--border)}
+[data-testid="stSidebar"][aria-expanded="true"] {min-width:264px;max-width:264px;width:264px!important}
+[data-testid="stSidebarContent"] {padding:0!important}
+[data-testid="stSidebarUserContent"] {margin:0!important;padding:calc(var(--bar) + 29px) 0 0}
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {gap:0}
+[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] > div > [data-testid="stVerticalBlock"] {min-height:calc(100dvh - var(--bar) - 29px)}
+[data-testid="stSidebar"] [data-testid="stElementContainer"]:has(.version) {margin-top:auto}
+.masthead {
+  position:fixed; z-index:1000000; inset:0 0 auto 0; height:var(--bar);
+  display:flex; justify-content:space-between; align-items:center;
+  padding:0 var(--gutter) 0 23px; background:var(--header);
+  border-bottom:1px solid var(--yellow); pointer-events:none;
+}
+.brand,.service,.inline,.section-label,.legend,.health-line,.reading {display:flex;align-items:center}
+.brand {gap:14px}
+.brand img {width:44px;height:44px}
+.brand strong {font:700 29px/1.08 var(--font-heading);color:var(--yellow)}
+.brand small,.service small {display:block;color:var(--muted);font-size:14px;line-height:1.25;margin-top:3px}
+.service {gap:16px;text-align:right}
+.service small {margin:0;padding-left:18px;border-left:1px solid var(--border);line-height:24px;font-size:15px}
+.dot {display:inline-block;border-radius:50%!important;width:9px;height:9px;background:currentColor;vertical-align:1px;margin-right:8px}
+.green {color:var(--green)}.yellow {color:var(--yellow)}.red {color:var(--red)}.blue {color:var(--blue)}.muted {color:var(--muted)}
+.workspace {margin:0 21px 13px;color:var(--yellow);letter-spacing:1.45px;font-size:13px;font-weight:700}
+.environment {margin:24px 22px;padding-top:23px;border-top:1px solid var(--border);font-size:16px}
+.environment small {display:block;color:var(--muted);font-size:14px;margin:18px 0 4px}
+.environment .connection {margin-top:14px;font-size:15px}
+.version {margin:12px 22px 0;padding:18px 0 22px;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
+.stApp [data-testid="stSidebar"] [class*="st-key-nav_"] button {
+  display:flex;justify-content:flex-start;width:100%;height:auto;min-height:49px;
+  text-align:left;padding:10px 10px 10px 20px;gap:13px;font-weight:normal;
+  color:var(--text);background:transparent;border:0;border-left:3px solid transparent
+}
+.stApp [data-testid="stSidebar"] [class*="st-key-nav_"] button p {font-size:16px;line-height:1.4}
+.stApp [data-testid="stSidebar"] [class*="st-key-nav_"] button:before {
+  content:"";flex:none;width:20px;height:20px;display:block;
+  background:currentColor;mask:var(--icon) center/contain no-repeat
+}
+.stApp [data-testid="stSidebar"] [class*="st-key-nav_"] button:hover {background:var(--panel);color:var(--yellow)}
+.stApp [data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] {
+  border-left-color:var(--yellow);background:var(--active);color:var(--yellow)
+}
+.stApp [data-testid="stSidebar"] [class*="st-key-nav_"] button[kind="primary"] p {font-weight:bold}
+
+.page-head {border-bottom:1px solid var(--border);padding:0 0 16px}
+.page-head p {color:var(--muted);font-size:16px;margin:5px 0 0}

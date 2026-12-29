@@ -1,0 +1,21 @@
+body,.stApp,.stApp p,.stApp button,.stApp input,.stApp textarea,.stApp select,
+.stApp label,.stApp td,.stApp th,.stApp pre,.stApp code,.stApp [data-baseweb="select"] div,
+.stApp [data-testid="stText"],[role="listbox"] *, [data-baseweb="popover"] *,
+[data-testid="stTooltipContent"],[role="tooltip"] {font-family:var(--font-body)!important}
+.stApp h1,.stApp h2,.stApp h3,.stApp h4,.stApp h5,.stApp h6,.stat strong {
+  font-family:var(--font-heading)!important;color:var(--yellow);line-height:1.14;
+  font-weight:700;letter-spacing:normal;margin:0;padding:0
+}
+.stApp h1 {font-size:32px}
+.stApp h2,.stApp h3 {font-size:22px}
+.stApp h4 {font-size:19px}
+.stApp p,.stApp label,.stApp button p,.stApp [data-testid="stText"] {font-size:16px;line-height:1.42}
+.stApp [data-testid="stCaptionContainer"] p,.stApp [data-testid="stFileUploaderDropzoneInstructions"] small {color:var(--muted);font-size:14px}
+.stApp a {color:var(--blue)}
+.stApp pre,.stApp code {white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text);background:var(--secondary)}
+.stApp [data-testid="stText"] {overflow-wrap:anywhere;white-space:pre-wrap}
+.stApp button p,.stApp button [data-testid="stMarkdownContainer"] {color:inherit}
+.stApp [data-testid="stAlert"] [data-testid="stMarkdownContainer"] p {color:inherit}
+.stApp [data-testid="stCaptionContainer"] {opacity:1}
+.stApp [data-testid="stHeading"] h3 {margin-bottom:10px}
+.stApp [data-testid="stHeading"] {scroll-margin-top:calc(var(--bar) + 10px)}
